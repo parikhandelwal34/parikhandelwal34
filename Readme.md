@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pari-khandelwal-p34"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="parikhandelwal34@gmal.com"><img src="https://img.shields.io/badge/Email-B45CD6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:parikhandelwal34@gmail.com"><img src="https://img.shields.io/badge/Email-B45CD6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/parikhandelwal34"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://leetcode.com/u/Pari_khandelwal_04/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
   <a href="https://www.codechef.com/users/pari_0403"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
