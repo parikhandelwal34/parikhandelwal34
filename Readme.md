@@ -1,29 +1,21 @@
-<!-- Typing animation intro -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=B45CD6&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B+I'm+Pari+Khandelwal;MERN+Stack+Developer;I+build+real-world+web+apps;Always+learning+something+new" alt="Typing intro" />
 </p>
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/-Email-B45CD6?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=parikhandelwal34&color=B45CD6&style=flat-square&label=Profile+Views" />
+  <a href="https://www.linkedin.com/in/pari-khandelwal-p34"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="parikhandelwal34@gmal.com"><img src="https://img.shields.io/badge/Email-B45CD6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/parikhandelwal34"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/Pari_khandelwal_04/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://www.codechef.com/users/pari_0403"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
+  <a href="https://www.geeksforgeeks.org/profile/parikh34"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" /></a>
 </p>
+
+---
 
 ### 🛠️ Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,tailwind,git,github,vscode&perline=11" />
 </p>
-
-### 🚀 Featured Projects
-
-| Project | What it does | Links |
-|---|---|---|
-| 🍕 **PizzaHub** | Full-stack MERN pizza ordering app with user & admin dashboards | [Live](YOUR_PIZZAHUB_LIVE_LINK) · [Code](https://github.com/parikhandelwal34/pizza-delivery-app) |
-| 🌦️ **Smart Weather Dashboard** | React weather app with real-time data, location search and forecast | [Live](YOUR_WEATHER_LIVE_LINK) · [Code](https://github.com/parikhandelwal34/Smart-Weather-Dashboard-) |
-| 🛒 **Vendora** | YOUR_VENDORA_ONE_LINE_DESCRIPTION | [Live](YOUR_VENDORA_LIVE_LINK) · [Code](https://github.com/parikhandelwal34/vendora) |
-
----
-
-
 
