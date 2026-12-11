@@ -9,24 +9,11 @@
   <img src="https://komarev.com/ghpvc/?username=parikhandelwal34&color=B45CD6&style=flat-square&label=Profile+Views" />
 </p>
 
----
-
-### 🙋‍♀️ About Me
-
-- 🔭 Currently building **full-stack MERN apps**
-- 🌱 Learning **YOUR_CURRENT_TOPIC (e.g. TypeScript / Next.js / DSA)**
-- 🤝 Open to **internships and collaborations**
-- ⚡ Fun fact: **YOUR_FUN_FACT**
-
----
-
 ### 🛠️ Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,tailwind,git,github,vscode&perline=11" />
 </p>
-
----
 
 ### 🚀 Featured Projects
 
@@ -38,30 +25,5 @@
 
 ---
 
-### 📊 GitHub Stats
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=parikhandelwal34&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://streak-stats.demolab.com?user=parikhandelwal34&theme=tokyonight&hide_border=true" />
-</p>
 
----
-
-### 🐍 Watch my contributions get eaten
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parikhandelwal34/parikhandelwal34/output/github-snake-dark.svg" />
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/parikhandelwal34/parikhandelwal34/output/github-snake.svg" />
-</picture>
-
----
-
-<details>
-<summary>💬 <b>Click to know what I'm working on right now</b></summary>
-<br>
-
-- Improving **Vendora** with new features
-- Practicing DSA regularly
-- Exploring new tools in the MERN ecosystem
-
-</details>
